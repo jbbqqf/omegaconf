@@ -1,21 +1,21 @@
 {
   "generated_on": "2026-05-01",
-  "generated_at": "2026-05-01T08:53:57Z",
+  "generated_at": "2026-05-01T20:43:41Z",
   "repo": "omry/omegaconf",
   "summary": {
-    "open_total": 88,
+    "open_total": 87,
     "by_category": [
       {
         "category": "Bug",
         "emoji": "🐛",
-        "count": 38,
-        "percentage": 43.2
+        "count": 37,
+        "percentage": 42.5
       },
       {
         "category": "Enhancement",
         "emoji": "✨",
         "count": 44,
-        "percentage": 50.0
+        "percentage": 50.6
       },
       {
         "category": "Documentation",
@@ -46,7 +46,7 @@
       {
         "status": "in progress",
         "emoji": "🔄",
-        "count": 4
+        "count": 3
       },
       {
         "status": "community PR",
@@ -66,7 +66,7 @@
       {
         "status": "done",
         "emoji": "✅",
-        "count": 15
+        "count": 16
       }
     ]
   },
@@ -132,26 +132,6 @@
         "needs triage"
       ],
       "url": "https://github.com/omry/omegaconf/issues/1120"
-    },
-    {
-      "number": 1131,
-      "title": "`OmegaConf.resolve` should crash when a resolver input is missing",
-      "category": "Bug",
-      "category_emoji": "🐛",
-      "status": "in progress",
-      "status_emoji": "🔄",
-      "prs": [
-        {
-          "number": 1289,
-          "url": "https://github.com/omry/omegaconf/pull/1289"
-        }
-      ],
-      "created": "2023-10-11",
-      "updated": "2026-04-24",
-      "labels": [
-        "bug"
-      ],
-      "url": "https://github.com/omry/omegaconf/issues/1131"
     },
     {
       "number": 91,
@@ -1779,9 +1759,36 @@
         "needs triage"
       ],
       "url": "https://github.com/omry/omegaconf/issues/1148"
+    },
+    {
+      "number": 1131,
+      "title": "`OmegaConf.resolve` should crash when a resolver input...",
+      "category": "Bug",
+      "category_emoji": "🐛",
+      "status": "done",
+      "status_emoji": "✅",
+      "prs": [
+        {
+          "number": 1289,
+          "url": "https://github.com/omry/omegaconf/pull/1289"
+        }
+      ],
+      "created": "2023-10-11",
+      "updated": "2026-04-24",
+      "labels": [
+        "bug"
+      ],
+      "url": "https://github.com/omry/omegaconf/issues/1131"
     }
   ],
   "updates": [
+    {
+      "ts": "2026-05-01T20:43:41Z",
+      "kind": "closed",
+      "issue": 1131,
+      "issue_url": "https://github.com/omry/omegaconf/issues/1131",
+      "title": "`OmegaConf.resolve` should crash when a resolver input..."
+    },
     {
       "ts": "2026-04-29T20:40:32Z",
       "kind": "status",

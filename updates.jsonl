@@ -25,3 +25,4 @@
 {"ts": "2026-04-29T19:25:08Z", "kind": "label", "issue": 1129, "issue_url": "https://github.com/omry/omegaconf/issues/1129", "title": "Add function to check if key exists", "detail": "removed \"needs triage\""}
 {"ts": "2026-04-29T19:33:02Z", "kind": "closed", "issue": 1148, "issue_url": "https://github.com/omry/omegaconf/issues/1148", "title": "ImportError: cannot import name 'get_ref_type' from 'om..."}
 {"ts": "2026-04-29T20:40:32Z", "kind": "status", "issue": 1131, "issue_url": "https://github.com/omry/omegaconf/issues/1131", "title": "`OmegaConf.resolve` should crash when a resolver input is missing", "detail": "not started → in progress", "pr": {"number": 1289, "url": "https://github.com/omry/omegaconf/pull/1289"}}
+{"ts": "2026-05-01T20:43:41Z", "kind": "closed", "issue": 1131, "issue_url": "https://github.com/omry/omegaconf/issues/1131", "title": "`OmegaConf.resolve` should crash when a resolver input..."}
