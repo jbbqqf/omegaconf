@@ -2,6 +2,7 @@
   "closed_at": {
     "1006": "2026-04-27",
     "1019": "2026-04-27",
+    "1087": "2026-05-01",
     "1112": "2026-04-27",
     "1123": "2026-04-28",
     "1131": "2026-05-01",
@@ -14,7 +15,7 @@
     "1261": "2026-04-27",
     "422": "2026-04-27"
   },
-  "generated_at": "2026-05-01T20:43:41Z",
+  "generated_at": "2026-05-01T20:45:22Z",
   "issues": {
     "1020": {
       "category": "Bug",
@@ -169,20 +170,6 @@
       "status": "not started",
       "title": "ListConfig errors when is [:-1] applied to empty list",
       "updated_at": "2026-04-24T06:27:55Z"
-    },
-    "1087": {
-      "category": "Bug",
-      "created_at": "2023-06-11T08:16:34Z",
-      "labels": [
-        "bug"
-      ],
-      "pr_numbers": [
-        "1285"
-      ],
-      "state": "OPEN",
-      "status": "in progress",
-      "title": "`unsafe_merge` crashes with nested structured config and union type",
-      "updated_at": "2026-04-27T04:35:59Z"
     },
     "1095": {
       "category": "Bug",

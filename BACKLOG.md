@@ -39,13 +39,13 @@
 
 | Category | Count | Percentage |
 |----------|-------|------------|
-| 🐛 Bug | 37 | 42.5% |
-| ✨ Enhancement | 44 | 50.6% |
-| 📄 Documentation | 3 | 3.4% |
+| 🐛 Bug | 36 | 41.9% |
+| ✨ Enhancement | 44 | 51.2% |
+| 📄 Documentation | 3 | 3.5% |
 | ❓ Question | 0 | 0.0% |
 | 🔧 Refactor | 2 | 2.3% |
-| 🏗️ Build | 1 | 1.1% |
-| **Total** | **87** | |
+| 🏗️ Build | 1 | 1.2% |
+| **Total** | **86** | |
 
 </td><td>
 
@@ -53,18 +53,17 @@
 
 | Status | Count |
 |--------|-------|
-| 🔄 in progress | 3 |
+| 🔄 in progress | 2 |
 | 🤝 community PR | 4 |
 | 🚫 blocked | 4 |
 | ⬜ not started | 76 |
-| ✅ done | 16 |
+| ✅ done | 17 |
 
 
 </td></tr></table>
 
 | Issue | Title | Category | Status | PR | Created | Updated | Labels |
 |-------|-------|----------|----|---------|---------|---------|--------|
-| [#1087](https://github.com/omry/omegaconf/issues/1087) | `unsafe_merge` crashes with nested structured config an... | <span title="Bug">🐛</span> | <span title="in progress">🔄</span> | [#1285](https://github.com/omry/omegaconf/pull/1285) | 2023‑06‑11 | 2026‑04‑27 | bug |
 | [#1103](https://github.com/omry/omegaconf/issues/1103) | One should be allowed to re-instantiate a structured ob... | <span title="Bug">🐛</span> | <span title="in progress">🔄</span> | [#1104](https://github.com/omry/omegaconf/pull/1104) | 2023‑07‑14 | 2026‑04‑27 | bug, awaiting response |
 | [#1120](https://github.com/omry/omegaconf/issues/1120) | Escaped resolver modifying `_root_` doesn't work | <span title="Bug">🐛</span> | <span title="in progress">🔄</span> | [#1113](https://github.com/omry/omegaconf/pull/1113) | 2023‑08‑30 | 2026‑04‑24 | bug, needs triage |
 | [#91](https://github.com/omry/omegaconf/issues/91) | Consider supporting basic operators in interpolations o... | <span title="Enhancement">✨</span> | <span title="community PR">🤝</span> | [#1229](https://github.com/omry/omegaconf/pull/1229) | 2019‑12‑02 | 2026‑04‑26 | enhancement, has-workaround |
@@ -167,6 +166,7 @@
 | [#1123](https://github.com/omry/omegaconf/issues/1123) | Inconsistencies in recursive behavior in `set_readonly()` | <span title="Bug">🐛</span> | <span title="done">✅</span> | [#1124](https://github.com/omry/omegaconf/pull/1124) | 2023‑09‑20 | 2026‑04‑24 | bug, needs triage |
 | [#1148](https://github.com/omry/omegaconf/issues/1148) | ImportError: cannot import name 'get_ref_type' from 'om... | <span title="Bug">🐛</span> | <span title="done">✅</span> |  | 2024‑01‑08 | 2026‑04‑24 | needs triage |
 | [#1131](https://github.com/omry/omegaconf/issues/1131) | `OmegaConf.resolve` should crash when a resolver input... | <span title="Bug">🐛</span> | <span title="done">✅</span> | [#1289](https://github.com/omry/omegaconf/pull/1289) | 2023‑10‑11 | 2026‑04‑24 | bug |
+| [#1087](https://github.com/omry/omegaconf/issues/1087) | `unsafe_merge` crashes with nested structured config an... | <span title="Bug">🐛</span> | <span title="done">✅</span> | [#1285](https://github.com/omry/omegaconf/pull/1285) | 2023‑06‑11 | 2026‑04‑27 | bug |
 <!-- END GENERATED BACKLOG -->
 
 ## Manual comments

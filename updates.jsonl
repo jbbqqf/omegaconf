@@ -26,3 +26,4 @@
 {"ts": "2026-04-29T19:33:02Z", "kind": "closed", "issue": 1148, "issue_url": "https://github.com/omry/omegaconf/issues/1148", "title": "ImportError: cannot import name 'get_ref_type' from 'om..."}
 {"ts": "2026-04-29T20:40:32Z", "kind": "status", "issue": 1131, "issue_url": "https://github.com/omry/omegaconf/issues/1131", "title": "`OmegaConf.resolve` should crash when a resolver input is missing", "detail": "not started → in progress", "pr": {"number": 1289, "url": "https://github.com/omry/omegaconf/pull/1289"}}
 {"ts": "2026-05-01T20:43:41Z", "kind": "closed", "issue": 1131, "issue_url": "https://github.com/omry/omegaconf/issues/1131", "title": "`OmegaConf.resolve` should crash when a resolver input..."}
+{"ts": "2026-05-01T20:45:22Z", "kind": "closed", "issue": 1087, "issue_url": "https://github.com/omry/omegaconf/issues/1087", "title": "`unsafe_merge` crashes with nested structured config an..."}

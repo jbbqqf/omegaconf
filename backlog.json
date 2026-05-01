@@ -1,27 +1,27 @@
 {
   "generated_on": "2026-05-01",
-  "generated_at": "2026-05-01T20:43:41Z",
+  "generated_at": "2026-05-01T20:45:22Z",
   "repo": "omry/omegaconf",
   "summary": {
-    "open_total": 87,
+    "open_total": 86,
     "by_category": [
       {
         "category": "Bug",
         "emoji": "🐛",
-        "count": 37,
-        "percentage": 42.5
+        "count": 36,
+        "percentage": 41.9
       },
       {
         "category": "Enhancement",
         "emoji": "✨",
         "count": 44,
-        "percentage": 50.6
+        "percentage": 51.2
       },
       {
         "category": "Documentation",
         "emoji": "📄",
         "count": 3,
-        "percentage": 3.4
+        "percentage": 3.5
       },
       {
         "category": "Question",
@@ -39,14 +39,14 @@
         "category": "Build",
         "emoji": "🏗️",
         "count": 1,
-        "percentage": 1.1
+        "percentage": 1.2
       }
     ],
     "by_status": [
       {
         "status": "in progress",
         "emoji": "🔄",
-        "count": 3
+        "count": 2
       },
       {
         "status": "community PR",
@@ -66,31 +66,11 @@
       {
         "status": "done",
         "emoji": "✅",
-        "count": 16
+        "count": 17
       }
     ]
   },
   "issues": [
-    {
-      "number": 1087,
-      "title": "`unsafe_merge` crashes with nested structured config and union type",
-      "category": "Bug",
-      "category_emoji": "🐛",
-      "status": "in progress",
-      "status_emoji": "🔄",
-      "prs": [
-        {
-          "number": 1285,
-          "url": "https://github.com/omry/omegaconf/pull/1285"
-        }
-      ],
-      "created": "2023-06-11",
-      "updated": "2026-04-27",
-      "labels": [
-        "bug"
-      ],
-      "url": "https://github.com/omry/omegaconf/issues/1087"
-    },
     {
       "number": 1103,
       "title": "One should be allowed to re-instantiate a structured object with missing values",
@@ -1779,9 +1759,36 @@
         "bug"
       ],
       "url": "https://github.com/omry/omegaconf/issues/1131"
+    },
+    {
+      "number": 1087,
+      "title": "`unsafe_merge` crashes with nested structured config an...",
+      "category": "Bug",
+      "category_emoji": "🐛",
+      "status": "done",
+      "status_emoji": "✅",
+      "prs": [
+        {
+          "number": 1285,
+          "url": "https://github.com/omry/omegaconf/pull/1285"
+        }
+      ],
+      "created": "2023-06-11",
+      "updated": "2026-04-27",
+      "labels": [
+        "bug"
+      ],
+      "url": "https://github.com/omry/omegaconf/issues/1087"
     }
   ],
   "updates": [
+    {
+      "ts": "2026-05-01T20:45:22Z",
+      "kind": "closed",
+      "issue": 1087,
+      "issue_url": "https://github.com/omry/omegaconf/issues/1087",
+      "title": "`unsafe_merge` crashes with nested structured config an..."
+    },
     {
       "ts": "2026-05-01T20:43:41Z",
       "kind": "closed",
