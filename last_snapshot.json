@@ -15,7 +15,7 @@
     "1261": "2026-04-27",
     "422": "2026-04-27"
   },
-  "generated_at": "2026-05-02T08:17:49Z",
+  "generated_at": "2026-05-03T08:29:45Z",
   "issues": {
     "1020": {
       "category": "Bug",
@@ -447,7 +447,7 @@
       "state": "OPEN",
       "status": "not started",
       "title": "Revert list_merge_mode before stable 2.4",
-      "updated_at": "2026-04-24T08:53:50Z"
+      "updated_at": "2026-05-03T03:48:13Z"
     },
     "1271": {
       "category": "Enhancement",

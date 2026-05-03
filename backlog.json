@@ -1,6 +1,6 @@
 {
-  "generated_on": "2026-05-02",
-  "generated_at": "2026-05-02T08:17:49Z",
+  "generated_on": "2026-05-03",
+  "generated_at": "2026-05-03T08:29:45Z",
   "repo": "omry/omegaconf",
   "summary": {
     "open_total": 86,
@@ -1344,7 +1344,7 @@
       "status_emoji": "⬜",
       "prs": [],
       "created": "2026-04-24",
-      "updated": "2026-04-24",
+      "updated": "2026-05-03",
       "labels": [],
       "url": "https://github.com/omry/omegaconf/issues/1263"
     },

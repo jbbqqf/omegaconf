@@ -1,7 +1,7 @@
 # Detailed Open Issues: omry/omegaconf
 
 <!-- BEGIN GENERATED BACKLOG -->
-*Generated on: 2026-05-02*
+*Generated on: 2026-05-03*
 
 <table align="right">
 <tr><td>
@@ -142,7 +142,7 @@
 | [#1191](https://github.com/omry/omegaconf/issues/1191) | Controlling conflict resolution in merge_with | <span title="Enhancement">✨</span> | <span title="not started">⬜</span> |  | 2024‑08‑20 | 2026‑04‑24 | enhancement |
 | [#1236](https://github.com/omry/omegaconf/issues/1236) | Instantiating a class with Union-typed fields doesn't w... | <span title="Enhancement">✨</span> | <span title="not started">⬜</span> |  | 2026‑02‑22 | 2026‑04‑24 | enhancement |
 | [#1255](https://github.com/omry/omegaconf/issues/1255) | Evaluate migrating packaging metadata and build config... | <span title="Enhancement">✨</span> | <span title="not started">⬜</span> |  | 2026‑04‑22 | 2026‑04‑24 | enhancement |
-| [#1263](https://github.com/omry/omegaconf/issues/1263) | Revert list_merge_mode before stable 2.4 | <span title="Enhancement">✨</span> | <span title="not started">⬜</span> |  | 2026‑04‑24 | 2026‑04‑24 |  |
+| [#1263](https://github.com/omry/omegaconf/issues/1263) | Revert list_merge_mode before stable 2.4 | <span title="Enhancement">✨</span> | <span title="not started">⬜</span> |  | 2026‑04‑24 | 2026‑05‑03 |  |
 | [#1271](https://github.com/omry/omegaconf/issues/1271) | Support Union[Literal[...], other_type] annotations in... | <span title="Enhancement">✨</span> | <span title="not started">⬜</span> |  | 2026‑04‑24 | 2026‑04‑24 |  |
 | [#1274](https://github.com/omry/omegaconf/issues/1274) | Python 3.10 minimum: remove version guards and moderniz... | <span title="Refactor">🔧</span> | <span title="not started">⬜</span> |  | 2026‑04‑24 | 2026‑04‑24 |  |
 | [#1282](https://github.com/omry/omegaconf/issues/1282) | Migrate Documentation from Read the docs to a GitHub ho... | <span title="Documentation">📄</span> | <span title="not started">⬜</span> |  | 2026‑04‑26 | 2026‑04‑26 | documentation |
