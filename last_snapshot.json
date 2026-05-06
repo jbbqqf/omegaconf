@@ -15,7 +15,7 @@
     "1261": "2026-04-27",
     "422": "2026-04-27"
   },
-  "generated_at": "2026-05-05T09:04:17Z",
+  "generated_at": "2026-05-06T09:15:45Z",
   "issues": {
     "1020": {
       "category": "Bug",
@@ -446,8 +446,8 @@
       "pr_numbers": [],
       "state": "OPEN",
       "status": "not started",
-      "title": "Revert list_merge_mode before stable 2.4",
-      "updated_at": "2026-05-03T03:48:13Z"
+      "title": "RFC: Revert list_merge_mode before stable 2.4",
+      "updated_at": "2026-05-05T10:33:47Z"
     },
     "1271": {
       "category": "Enhancement",
