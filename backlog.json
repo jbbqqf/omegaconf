@@ -1,21 +1,21 @@
 {
-  "generated_on": "2026-05-07",
-  "generated_at": "2026-05-07T09:26:28Z",
+  "generated_on": "2026-05-08",
+  "generated_at": "2026-05-08T05:43:44Z",
   "repo": "omry/omegaconf",
   "summary": {
-    "open_total": 86,
+    "open_total": 85,
     "by_category": [
       {
         "category": "Bug",
         "emoji": "🐛",
         "count": 36,
-        "percentage": 41.9
+        "percentage": 42.4
       },
       {
         "category": "Enhancement",
         "emoji": "✨",
-        "count": 44,
-        "percentage": 51.2
+        "count": 43,
+        "percentage": 50.6
       },
       {
         "category": "Documentation",
@@ -33,7 +33,7 @@
         "category": "Refactor",
         "emoji": "🔧",
         "count": 2,
-        "percentage": 2.3
+        "percentage": 2.4
       },
       {
         "category": "Build",
@@ -61,12 +61,12 @@
       {
         "status": "not started",
         "emoji": "⬜",
-        "count": 76
+        "count": 75
       },
       {
         "status": "done",
         "emoji": "✅",
-        "count": 17
+        "count": 18
       }
     ]
   },
@@ -852,21 +852,6 @@
         "needs triage"
       ],
       "url": "https://github.com/omry/omegaconf/issues/958"
-    },
-    {
-      "number": 959,
-      "title": "Would you please consider realizing an comparing funciton like \"Differ.compare()\"?",
-      "category": "Enhancement",
-      "category_emoji": "✨",
-      "status": "not started",
-      "status_emoji": "⬜",
-      "prs": [],
-      "created": "2022-06-01",
-      "updated": "2026-04-24",
-      "labels": [
-        "needs triage"
-      ],
-      "url": "https://github.com/omry/omegaconf/issues/959"
     },
     {
       "number": 969,
@@ -1779,9 +1764,31 @@
         "bug"
       ],
       "url": "https://github.com/omry/omegaconf/issues/1087"
+    },
+    {
+      "number": 959,
+      "title": "Would you please consider realizing an comparing funcit...",
+      "category": "Enhancement",
+      "category_emoji": "✨",
+      "status": "done",
+      "status_emoji": "✅",
+      "prs": [],
+      "created": "2022-06-01",
+      "updated": "2026-04-24",
+      "labels": [
+        "needs triage"
+      ],
+      "url": "https://github.com/omry/omegaconf/issues/959"
     }
   ],
   "updates": [
+    {
+      "ts": "2026-05-08T05:43:44Z",
+      "kind": "closed",
+      "issue": 959,
+      "issue_url": "https://github.com/omry/omegaconf/issues/959",
+      "title": "Would you please consider realizing an comparing funcit..."
+    },
     {
       "ts": "2026-05-01T20:45:22Z",
       "kind": "closed",

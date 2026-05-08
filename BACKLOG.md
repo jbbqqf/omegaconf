@@ -1,7 +1,7 @@
 # Detailed Open Issues: omry/omegaconf
 
 <!-- BEGIN GENERATED BACKLOG -->
-*Generated on: 2026-05-07*
+*Generated on: 2026-05-08*
 
 <table align="right">
 <tr><td>
@@ -39,13 +39,13 @@
 
 | Category | Count | Percentage |
 |----------|-------|------------|
-| 🐛 Bug | 36 | 41.9% |
-| ✨ Enhancement | 44 | 51.2% |
+| 🐛 Bug | 36 | 42.4% |
+| ✨ Enhancement | 43 | 50.6% |
 | 📄 Documentation | 3 | 3.5% |
 | ❓ Question | 0 | 0.0% |
-| 🔧 Refactor | 2 | 2.3% |
+| 🔧 Refactor | 2 | 2.4% |
 | 🏗️ Build | 1 | 1.2% |
-| **Total** | **86** | |
+| **Total** | **85** | |
 
 </td><td>
 
@@ -56,8 +56,8 @@
 | 🔄 in progress | 2 |
 | 🤝 community PR | 4 |
 | 🚫 blocked | 4 |
-| ⬜ not started | 76 |
-| ✅ done | 17 |
+| ⬜ not started | 75 |
+| ✅ done | 18 |
 
 
 </td></tr></table>
@@ -111,7 +111,6 @@
 | [#928](https://github.com/omry/omegaconf/issues/928) | `OmegaConf.get_type` inconsistent on `NoneType` | <span title="Bug">🐛</span> | <span title="not started">⬜</span> |  | 2022‑05‑15 | 2026‑04‑24 | bug, needs triage |
 | [#936](https://github.com/omry/omegaconf/issues/936) | Generated files use obsolete typing.io import | <span title="Bug">🐛</span> | <span title="not started">⬜</span> |  | 2022‑05‑18 | 2026‑04‑24 | bug, needs triage |
 | [#958](https://github.com/omry/omegaconf/issues/958) | ```OmegaConf.to_yaml``` adds unexpected new lines and q... | <span title="Enhancement">✨</span> | <span title="not started">⬜</span> |  | 2022‑05‑31 | 2026‑04‑24 | needs triage |
-| [#959](https://github.com/omry/omegaconf/issues/959) | Would you please consider realizing an comparing funcit... | <span title="Enhancement">✨</span> | <span title="not started">⬜</span> |  | 2022‑06‑01 | 2026‑04‑24 | needs triage |
 | [#969](https://github.com/omry/omegaconf/issues/969) | Follow up on deprecation of `register_resolver()` | <span title="Enhancement">✨</span> | <span title="not started">⬜</span> |  | 2022‑06‑21 | 2026‑04‑24 | maintenance, needs triage |
 | [#974](https://github.com/omry/omegaconf/issues/974) | fails on `Dict[Any, str]` if passed in a list of strings | <span title="Bug">🐛</span> | <span title="not started">⬜</span> |  | 2022‑07‑13 | 2026‑04‑29 | needs triage |
 | [#976](https://github.com/omry/omegaconf/issues/976) | Improve support for NoneType | <span title="Bug">🐛</span> | <span title="not started">⬜</span> |  | 2022‑07‑14 | 2026‑04‑24 | bug, needs triage, structured config |
@@ -167,6 +166,7 @@
 | [#1148](https://github.com/omry/omegaconf/issues/1148) | ImportError: cannot import name 'get_ref_type' from 'om... | <span title="Bug">🐛</span> | <span title="done">✅</span> |  | 2024‑01‑08 | 2026‑04‑24 | needs triage |
 | [#1131](https://github.com/omry/omegaconf/issues/1131) | `OmegaConf.resolve` should crash when a resolver input... | <span title="Bug">🐛</span> | <span title="done">✅</span> | [#1289](https://github.com/omry/omegaconf/pull/1289) | 2023‑10‑11 | 2026‑04‑24 | bug |
 | [#1087](https://github.com/omry/omegaconf/issues/1087) | `unsafe_merge` crashes with nested structured config an... | <span title="Bug">🐛</span> | <span title="done">✅</span> | [#1285](https://github.com/omry/omegaconf/pull/1285) | 2023‑06‑11 | 2026‑04‑27 | bug |
+| [#959](https://github.com/omry/omegaconf/issues/959) | Would you please consider realizing an comparing funcit... | <span title="Enhancement">✨</span> | <span title="done">✅</span> |  | 2022‑06‑01 | 2026‑04‑24 | needs triage |
 <!-- END GENERATED BACKLOG -->
 
 ## Manual comments
